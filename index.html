@@ -27,59 +27,63 @@
     <div class="centro">
         <h1>Três dias de histórias, encontros e descobertas que vão transformar a sua forma de ler o mundo.</h1>
         <h4>Participe de bate-papos com autores, lançamentos exclusivos, oficinas criativas e encontros literários para todas as idades. Garanta seu passaporte gratuito e receba a programação completa.</h4>
-        <div>
-            <form action="/processar-cadastro" method="post" class="colunaForm">
-                <input type="text" id="nome" name="nome" placeholder="Digite Seu Nome"><br>
-                <input type="text" id="idade" name="idade" placeholder="Digite Sua Idade"><br>
-                <input type="number" id="numero" name="numero" placeholder="Digite Seu Número de Telefone"><br>
-
-                <button type="submit" class="btnEnviar">Garantir meu ingresso gratuito</button>
-            </form> 
-        </div>
-        <div>
-            <img class="feiraImg" src="feiraLiteraria.png">
-        </div>
+        <button type="submit" class="btnEnviar">Fazer minha inscrição agora</button>
     </div>
     <div class="parte2">
-        <p>Por que participar?</p>
-        <h2>O Que Espera Por Você na Letra Viva</h2>
-        <div class="oqFazer">
-            <i class="fa-solid fa-book-open"></i>
-            <h3>Encontros com Autores</h3>
-            <p>Acompanhe mesas de debate, sessões de autógrafos e conversas abertas com escritores independentes e nomes consagrados.</p>
-        </div>
-        <div class="oqFazer">
-            <i class="fa-solid fa-feather"></i>
-            <h3>Oficinas e Sarais</h3>
-            <p>Participe de workshops práticos de escrita criativa, contação de histórias para crianças e apresentações culturais ao vivo.</p>
-        </div>
-        <div class="oqFazer">
-            <i class="fa-solid fa-store"></i>
-            <h3>Livrarias e Editoras Reunidas</h3>
-            <p>Explore estandes com títulos selecionados, lançamentos e descontos especiais exclusivos para os visitantes da feira.</p>
+        <p class="parte2Topo">Por que participar?</p>
+        <h2 class="parte2Titulo">O Que Espera Por Você na Letra Viva</h2>
+        <div class="gradeCards">
+            <div class="oqFazer">
+                <img src="bn.jpg">
+                <i class="fa-solid fa-book-open"></i>
+                <h3>Encontros com Autores</h3>
+                <p>Acompanhe mesas de debate, sessões de autógrafos e conversas abertas com escritores independentes e nomes consagrados.</p>
+            </div>
+            <div class="oqFazer">
+                <img src="livros.jpg">
+                <i class="fa-solid fa-feather"></i>
+                <h3>Oficinas e Sarais</h3>
+                <p>Participe de workshops práticos de escrita criativa, contação de histórias para crianças e apresentações culturais ao vivo.</p>
+            </div>
+            <div class="oqFazer">
+                <img src="lb1.jpg">
+                <i class="fa-solid fa-store"></i>
+                <h3>Livrarias e Editoras Reunidas</h3>
+                <p>Explore estandes com títulos selecionados, lançamentos e descontos especiais exclusivos para os visitantes da feira.</p>
+            </div>
         </div>
     </div>
     <div class="sobre">
-        <p>+30 Autores convidados | 15 Editoras e livrarias | 100% Gratuito e aberto ao público</p>
-        <div>
-            <p>"Um respiro cultural necessário. Saí de lá com a mochila cheia de livros novos e ideias incríveis após ouvir os autores de perto."</p>
-            <h6> — Mariana Silva, leitora e professora</h6>
-        </div>
-        <div>
-            <p>"A organização impecável e o contato direto com o público fazem dessa feira um dos momentos mais especiais do meu ano como escritor."</p>
-            <h6> — Carlos Mendes, autor convidado</h6>
+        <p class="numeros">+30 Autores convidados | 15 Editoras e livrarias | 100% Gratuito e aberto ao público</p>
+        <div class="depoimentos">
+            <div class="depoimento">
+                <p>"Um respiro cultural necessário. Saí de lá com a mochila cheia de livros novos e ideias incríveis após ouvir os autores de perto."</p>
+                <h6> — Mariana Silva, leitora e professora</h6>
+            </div>
+            <div class="depoimento">
+                <p>"A organização impecável e o contato direto com o público fazem dessa feira um dos momentos mais especiais do meu ano como escritor."</p>
+                <h6> — Carlos Mendes, autor convidado</h6>
+            </div>
         </div>
     </div>
-    <div>
+    <div class="inscricao">
         <p>As vagas para as oficinas e bate-papos são limitadas.</p>
-        <button type="submit" class="btnEnviar">Fazer minha inscrição agora</button>
+        <div>
+            <form class="colunaForm">
+                <input type="text" id="nome" name="nome" placeholder="Digite Seu Nome" class="campoNome">
+                <input type="text" id="idade" name="idade" placeholder="Digite Sua Idade" class="campoIdade">
+                <input type="number" id="numero" name="numero" placeholder="Digite Seu Número de Telefone" class="campoTelefone">
+
+                <button type="submit" class="btnEnviar">Garantir meu ingresso gratuito</button>
+            </form>
+        </div>
     </div>
     <footer>
         <div class="info">
-            <p>LETRA VIVA | Festival Literário</p>
+            <p class="nomeFestival">LETRA VIVA | Festival Literário</p>
             <p>12 a 14 de Março • Distrito Anhembi • Horário 9h às 21h • contato@letraviva.com.br</p>
         </div>
-        <div>
+        <div class="direitos">
             <p>© 2026 Letra Viva - Todos os direitos reservados.</p>
             <p>Política de Privacidade</p>
         </div>

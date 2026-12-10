@@ -1,304 +1,269 @@
-* {
-    margin: 0px;
-    padding: 0px;
+*{
+    margin: 0;
+    padding: 0;
     box-sizing: border-box;
     font-family: "Playfair Display", serif;
 }
-html {
-    scroll-behavior: smooth;
-}
-body {
+body{
     background-color: #F2E8D5;
     color: #342B29;
     line-height: 26px;
 }
-.cabecalho {
-    background-color: #F2E8D5;
-    color: #642D3D;
+.cabecalho{
+    background-color: #342B29;
+    color: #F2E8D5;
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 20px 60px;
-    position: sticky;
-    top: 0px;
-    z-index: 100;
-    border-bottom: 1px solid rgba(166, 83, 69, 0.25);
+    border-bottom: 2px solid #D9B77E;
 }
-.logo {
+.logo{
     display: flex;
     align-items: center;
     flex-wrap: wrap;
     gap: 10px;
-    font-size: 22px;
-    font-weight: 700;
-    color: #642D3D;
+    font-size: 24px;
+    font-weight: bold;
+    color: #F2E8D5;
 }
-.logo span {
+.logo span{
     font-family: "Playfair Display SC", serif;
-    letter-spacing: 1px;
+    letter-spacing: 2px;
 }
-.logo i {
+.logo i{
     color: #D9B77E;
-    font-size: 20px;
+    font-size: 22px;
 }
-.logo p {
+.logo p{
     width: 100%;
     font-family: "Montserrat", sans-serif;
     font-size: 10px;
     text-transform: uppercase;
-    letter-spacing: 2px;
-    color: #A65345;
-    margin-top: -8px;
-    font-weight: 600;
+    letter-spacing: 3px;
+    color: #D9B77E;
+    margin-top: -6px;
 }
-.infoHead {
-    display: flex;
-    gap: 20px;
-}
-.dataHora {
-    display: flex;
-    align-items: center;
-}
-.dataHora span {
+.dataHora span{
     font-family: "Montserrat", sans-serif;
-    color: #342B29;
+    color: #F2E8D5;
     font-size: 12px;
-    font-weight: 600;
-    text-transform: uppercase;
+    font-weight: bold;
     letter-spacing: 1px;
+    text-transform: uppercase;
 }
-.centro {
-    max-width: 1240px;
-    margin: 0px auto;
-    padding: 60px 60px;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    grid-template-areas:
-        "titulo imagem"
-        "subtitulo imagem"
-        "formulario imagem";
-    column-gap: 50px;
-    align-items: center;
-}
-.centro h1 {
-    grid-area: titulo;
-    color: #642D3D;
-    font-size: 42px;
-    line-height: 50px;
-    font-weight: 700;
-    margin-bottom: 18px;
-}
-.centro h4 {
-    grid-area: subtitulo;
-    font-family: "Montserrat", sans-serif;
-    color: #342B29;
-    font-size: 16px;
-    font-weight: 400;
-    line-height: 26px;
-    margin-bottom: 28px;
-}
-.centro > div:first-of-type {
-    grid-area: formulario;
-}
-.centro > div:last-of-type {
-    grid-area: imagem;
-}
-.feiraImg {
-    width: 100%;
-    height: 550px;
-    border-radius: 10px;
-    border: 2px solid #D9B77E;
-    box-shadow: 0px 14px 32px #342b2924;
-    display: block;
-    object-fit: cover;
-}
-.colunaForm {
+.centro{
+    background: linear-gradient(#342b29c7, #342b29d9), url("bn24.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 90px 60px;
     display: flex;
     flex-direction: column;
-    max-width: 440px;
+    align-items: flex-start;
 }
-.colunaForm br {
-    display: none;
-}
-.colunaForm input {
+.centro h1{
     width: 100%;
-    padding: 13px 16px;
-    margin-bottom: 12px;
-    border: 2px solid #A65345;
-    border-radius: 6px;
-    background-color: #FAF6EE;
-    color: #342B29;
+    max-width: 1100px;
+    margin: 0 auto 18px auto;
+    color: #F2E8D5;
+    font-size: 46px;
+    line-height: 54px;
+    padding-right: 260px;
+}
+.centro h4{
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto 34px auto;
     font-family: "Montserrat", sans-serif;
-    font-size: 14px;
-    outline: none;
-    transition: border-color 0.25s, box-shadow 0.25s;
+    font-weight: normal;
+    color: #F2E8D5;
+    font-size: 16px;
+    line-height: 26px;
+    padding-right: 320px;
 }
-.colunaForm input::placeholder {
-    color: #342b2999;
-}
-.colunaForm input:focus {
-    border-color: #642D3D;
-    box-shadow: 0px 0px 0px 3px #d9b77e73;
-}
-.btnEnviar {
+.btnEnviar{
     background-color: #642D3D;
     color: #F2E8D5;
     font-family: "Montserrat", sans-serif;
-    font-size: 15px;
-    font-weight: 600;
-    padding: 15px 28px;
-    border: none;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 14px 24px;
+    border: 2px solid #D9B77E;
     border-radius: 6px;
     cursor: pointer;
+    text-transform: uppercase;
     letter-spacing: 1px;
-    transition: background-color 0.25s, transform 0.2s, box-shadow 0.25s;
-    box-shadow: 0px 6px 16px #642d3d40;
 }
-.btnEnviar:hover {
+.btnEnviar:hover{
     background-color: #A65345;
-    transform: translateY(-2px);
-    box-shadow: 0px 8px 20px #a653454d;
 }
-.parte2 {
-    background-color: #FAF6EE;
+.parte2{
+    max-width: 1220px;
+    margin: 0 auto;
     padding: 70px 60px;
-    border-top: 1px solid rgba(166, 83, 69, 0.2);
-    border-bottom: 1px solid hsla(9, 41%, 46%, 0.2);
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 36px;
-    text-align: center;
 }
-.parte2 > p {
-    grid-column: 1 / -1;
+.parte2Topo{
     font-family: "Montserrat", sans-serif;
     color: #A65345;
-    font-size: 14px;
-    font-weight: 600;
+    font-size: 13px;
+    font-weight: bold;
     text-transform: uppercase;
     letter-spacing: 2px;
-    margin-bottom: -26px;
+    margin-bottom: 12px;
 }
-.parte2 > h2 {
-    grid-column: 1 / -1;
+.parte2Titulo{
     color: #642D3D;
-    font-size: 32px;
-    line-height: 40px;
-    font-weight: 700;
-    margin-bottom: 16px;
-}
-.oqFazer {
-    padding: 24px 20px;
-    border-radius: 8px;
-    transition: transform 0.25s;
-}
-.oqFazer:hover {
-    transform: translateY(-4px);
-}
-.oqFazer i {
     font-size: 36px;
-    color: #D9B77E;
-    margin-bottom: 16px;
-    display: inline-block;
+    line-height: 44px;
+    margin-bottom: 42px;
 }
-.oqFazer h3 {
-    color: #642D3D;
+.gradeCards{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+.oqFazer{
+    background-color: #FAF6EE;
+    border: 1px solid #D9B77E;
+    border-radius: 12px;
+    padding: 18px 18px 26px 18px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    align-content: flex-start;
+}
+.oqFazer img{
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 8px;
+    border-bottom: 3px solid #A65345;
+    margin-bottom: 18px;
+}
+.oqFazer i{
     font-size: 20px;
-    line-height: 28px;
+    color: #A65345;
+    margin-right: 10px;
     margin-bottom: 10px;
 }
-.oqFazer p {
+.oqFazer h3{
+    color: #642D3D;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+.oqFazer p{
+    width: 100%;
     font-family: "Montserrat", sans-serif;
-    color: #342B29;
     font-size: 14px;
     line-height: 22px;
+    color: #342B29;
 }
-.sobre {
-    max-width: 1100px;
-    margin: 0px auto;
-    padding: 65px 60px 45px 60px;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 28px;
+.sobre{
+    background: linear-gradient(90deg, #342B29, #642D3D);
+    padding-bottom: 56px;
 }
-.sobre > p {
-    grid-column: 1 / -1;
+.numeros{
+    color: #F2E8D5;
     text-align: center;
     font-family: "Montserrat", sans-serif;
     font-size: 14px;
-    font-weight: 600;
-    color: #642D3D;
-    padding-bottom: 18px;
-    border-bottom: 1px solid #d9b77e99;
-    margin-bottom: 8px;
+    font-weight: bold;
     letter-spacing: 1px;
+    padding: 18px 60px;
+    margin-bottom: 54px;
 }
-.sobre > div {
+.depoimentos{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    padding: 0 60px;
+}
+.depoimento{
     background-color: #FAF6EE;
-    border: 1px solid #D9B77E;
-    border-left: 4px solid #A65345;
+    border-left: 5px solid #D9B77E;
     border-radius: 8px;
-    padding: 26px 28px;
+    padding: 26px 30px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    box-shadow: 0px 6px 18px #342b290d;
 }
-.sobre > div p {
+.depoimento p{
     font-style: italic;
-    color: #342B29;
     font-size: 16px;
     line-height: 26px;
-    margin-bottom: 14px;
+    color: #342B29;
+    margin-bottom: 12px;
 }
-.sobre > div h6 {
+.depoimento h6{
     font-family: "Montserrat", sans-serif;
     color: #A65345;
-    font-size: 14px;
-    font-weight: 600;
+    font-size: 13px;
 }
-body > div:last-of-type {
-    background-color: #d9b77e38;
-    border-top: 1px solid #a6534540;
-    padding: 36px 60px;
+.inscricao{
+    background-color: #A65345;
+    color: #F2E8D5;
+    padding: 32px 60px;
     display: flex;
     justify-content: center;
     align-items: center;
     gap: 24px;
-    flex-wrap: wrap;
-    text-align: center;
 }
-body > div:last-of-type p {
+.inscricao p{
     font-family: "Montserrat", sans-serif;
-    font-weight: 600;
-    color: #342B29;
+    font-weight: bold;
     font-size: 16px;
 }
-footer {
+.colunaForm{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    background-color: #342B29E0;
+    padding: 16px;
+    border-radius: 10px;
+    border: 2px solid #D9B77E;
+    max-width: 960px;
+}
+.colunaForm input{
+    padding: 13px 16px;
+    border: 1px solid #D9B77E;
+    border-radius: 6px;
+    background-color: #F2E8D5;
+    color: #342B29;
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    outline: none;
+}
+.campoNome{
+    width: 220px;
+}
+.campoIdade{
+    width: 150px;
+}
+.campoTelefone{
+    width: 240px;
+}
+footer{
     background-color: #342B29;
     color: #F2E8D5;
-    padding: 38px 60px;
+    padding: 36px 60px;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    flex-wrap: wrap;
-    gap: 20px;
-    border-top: 4px solid #A65345;
+    border-top: 2px solid #D9B77E;
 }
-footer p {
+footer p{
     font-family: "Montserrat", sans-serif;
     font-size: 13px;
-    color: rgba(242, 232, 213, 0.85);
-    line-height: 22px;
+    color: #F2E8D5;
 }
-footer .info p:first-child {
+.nomeFestival{
     font-family: "Playfair Display SC", serif;
     color: #D9B77E;
     font-size: 16px;
-    font-weight: 700;
-    letter-spacing: 1px;
+    font-weight: bold;
     margin-bottom: 4px;
 }
-footer > div:last-child {
+.direitos{
     text-align: right;
 }
